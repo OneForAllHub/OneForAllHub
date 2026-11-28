@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-28T12:42:45Z",
+  "updated_at": "2026-11-28T18:31:44Z",
   "totals": {
     "repos_count": 17,
     "pages_count": 56,
-    "pages_daily": 0,
-    "pages_weekly": 52,
-    "pages_monthly": 52,
-    "pages_all_time": 65,
+    "pages_daily": 7,
+    "pages_weekly": 59,
+    "pages_monthly": 59,
+    "pages_all_time": 72,
     "repos_daily": 0,
-    "repos_weekly": 243,
-    "repos_monthly": 412,
-    "repos_uniques_monthly": 231,
+    "repos_weekly": 250,
+    "repos_monthly": 419,
+    "repos_uniques_monthly": 236,
     "total_stars": 6
   },
   "dates_30": [
@@ -75,7 +75,7 @@
     3,
     2,
     5,
-    0
+    7
   ],
   "repo_series_30": [
     0,
@@ -106,7 +106,7 @@
     67,
     47,
     30,
-    28,
+    35,
     0
   ],
   "repositories": [
@@ -152,14 +152,39 @@
       "description": "Live auto-updated directory of free LLM APIs & AI models with automated status checks, context windows, and JSON/CSV feeds.",
       "homepage": "https://oneforallhub.github.io/free-llm-apis-live/",
       "daily_views": 0,
-      "weekly_views": 10,
-      "monthly_views": 10,
-      "weekly_uniques": 9,
-      "monthly_uniques": 9,
-      "clones_14d": 299,
+      "weekly_views": 12,
+      "monthly_views": 12,
+      "weekly_uniques": 11,
+      "monthly_uniques": 11,
+      "clones_14d": 330,
       "stars": 0,
       "forks": 0,
-      "referrers": []
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "repo": "OneForAllHub",
+      "url": "https://github.com/OneForAllHub/OneForAllHub",
+      "description": "OneForAll | AI • VPN • TECH — Official GitHub Profile for @OneForAllHub",
+      "homepage": "https://t.me/OneForAllHub",
+      "daily_views": 0,
+      "weekly_views": 7,
+      "monthly_views": 10,
+      "weekly_uniques": 5,
+      "monthly_uniques": 8,
+      "clones_14d": 370,
+      "stars": 0,
+      "forks": 0,
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 9
+        }
+      ]
     },
     {
       "repo": "winget-pkgs",
@@ -198,26 +223,6 @@
         {
           "referrer": "github.com",
           "count": 1
-        }
-      ]
-    },
-    {
-      "repo": "OneForAllHub",
-      "url": "https://github.com/OneForAllHub/OneForAllHub",
-      "description": "OneForAll | AI • VPN • TECH — Official GitHub Profile for @OneForAllHub",
-      "homepage": "https://t.me/OneForAllHub",
-      "daily_views": 0,
-      "weekly_views": 4,
-      "monthly_views": 7,
-      "weekly_uniques": 3,
-      "monthly_uniques": 6,
-      "clones_14d": 303,
-      "stars": 0,
-      "forks": 0,
-      "referrers": [
-        {
-          "referrer": "github.com",
-          "count": 6
         }
       ]
     },
@@ -266,10 +271,30 @@
       "monthly_views": 3,
       "weekly_uniques": 3,
       "monthly_uniques": 3,
-      "clones_14d": 326,
+      "clones_14d": 411,
       "stars": 0,
       "forks": 0,
       "referrers": []
+    },
+    {
+      "repo": "awesome-tunneling",
+      "url": "https://github.com/OneForAllHub/awesome-tunneling",
+      "description": "List of ngrok, Cloudflare Tunnel, Tailscale, and ZeroTier alternatives and other tunneling software and services. Focus on self-hosting.",
+      "homepage": "",
+      "daily_views": 0,
+      "weekly_views": 2,
+      "monthly_views": 2,
+      "weekly_uniques": 1,
+      "monthly_uniques": 1,
+      "clones_14d": 18,
+      "stars": 0,
+      "forks": 0,
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 1
+        }
+      ]
     },
     {
       "repo": "free-games-radar",
@@ -281,7 +306,7 @@
       "monthly_views": 2,
       "weekly_uniques": 2,
       "monthly_uniques": 2,
-      "clones_14d": 275,
+      "clones_14d": 348,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -341,7 +366,7 @@
       "monthly_views": 1,
       "weekly_uniques": 1,
       "monthly_uniques": 1,
-      "clones_14d": 279,
+      "clones_14d": 340,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -371,22 +396,7 @@
       "monthly_views": 1,
       "weekly_uniques": 1,
       "monthly_uniques": 1,
-      "clones_14d": 267,
-      "stars": 0,
-      "forks": 0,
-      "referrers": []
-    },
-    {
-      "repo": "awesome-tunneling",
-      "url": "https://github.com/OneForAllHub/awesome-tunneling",
-      "description": "List of ngrok, Cloudflare Tunnel, Tailscale, and ZeroTier alternatives and other tunneling software and services. Focus on self-hosting.",
-      "homepage": "",
-      "daily_views": 0,
-      "weekly_views": 0,
-      "monthly_views": 0,
-      "weekly_uniques": 0,
-      "monthly_uniques": 0,
-      "clones_14d": 17,
+      "clones_14d": 297,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -401,7 +411,7 @@
       "monthly_views": 0,
       "weekly_uniques": 0,
       "monthly_uniques": 0,
-      "clones_14d": 4,
+      "clones_14d": 5,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -416,7 +426,7 @@
       "monthly_views": 0,
       "weekly_uniques": 0,
       "monthly_uniques": 0,
-      "clones_14d": 262,
+      "clones_14d": 315,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -467,9 +477,17 @@
       "repo": "free-llm-apis-live",
       "path": "/OneForAllHub/free-llm-apis-live",
       "title": "Overview",
-      "count": 9,
-      "uniques": 8,
+      "count": 11,
+      "uniques": 10,
       "url": "https://github.com/OneForAllHub/free-llm-apis-live"
+    },
+    {
+      "repo": "OneForAllHub",
+      "path": "/OneForAllHub/OneForAllHub",
+      "title": "Overview",
+      "count": 10,
+      "uniques": 8,
+      "url": "https://github.com/OneForAllHub/OneForAllHub"
     },
     {
       "repo": "HotaruNet",
@@ -478,14 +496,6 @@
       "count": 8,
       "uniques": 4,
       "url": "https://github.com/OneForAllHub/HotaruNet/blob/main/README.fa.md"
-    },
-    {
-      "repo": "OneForAllHub",
-      "path": "/OneForAllHub/OneForAllHub",
-      "title": "Overview",
-      "count": 7,
-      "uniques": 6,
-      "url": "https://github.com/OneForAllHub/OneForAllHub"
     },
     {
       "repo": "HotaruNet",
@@ -600,6 +610,22 @@
       "url": "https://github.com/OneForAllHub/awesome-freedom"
     },
     {
+      "repo": "awesome-tunneling",
+      "path": "/OneForAllHub/awesome-tunneling",
+      "title": "Overview",
+      "count": 1,
+      "uniques": 1,
+      "url": "https://github.com/OneForAllHub/awesome-tunneling"
+    },
+    {
+      "repo": "awesome-tunneling",
+      "path": "/OneForAllHub/awesome-tunneling/tree/master/scripts",
+      "title": "/tree/master/scripts",
+      "count": 1,
+      "uniques": 1,
+      "url": "https://github.com/OneForAllHub/awesome-tunneling/tree/master/scripts"
+    },
+    {
       "repo": "daily-cve-security-feed",
       "path": "/OneForAllHub/daily-cve-security-feed/commit/55fd15712ad7eb2007eec138347eef3525b55e34",
       "title": "/commit/55fd15712ad7eb2007eec138347eef3525b55e34",
@@ -712,10 +738,10 @@
       "title": "Free LLM APIs Live — Auto-Verified Free AI Models & Endpoints",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/",
       "type": "Main Hub",
-      "daily": 0,
-      "weekly": 11,
-      "monthly": 11,
-      "total": 11
+      "daily": 3,
+      "weekly": 14,
+      "monthly": 14,
+      "total": 14
     },
     {
       "repo": "free-llm-apis-live",
@@ -724,10 +750,10 @@
       "title": "Top 10 Free LLM API Providers (OpenAI-Compatible) — Live Health Status",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/free-llm-providers.html",
       "type": "SEO Page",
-      "daily": 0,
-      "weekly": 3,
-      "monthly": 3,
-      "total": 3
+      "daily": 2,
+      "weekly": 5,
+      "monthly": 5,
+      "total": 5
     },
     {
       "repo": "free-llm-apis-live",
@@ -736,10 +762,10 @@
       "title": "Free baidu LLM API Models (1 Active Endpoints)",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/baidu-free-models.html",
       "type": "SEO Page",
-      "daily": 0,
-      "weekly": 2,
-      "monthly": 2,
-      "total": 2
+      "daily": 1,
+      "weekly": 3,
+      "monthly": 3,
+      "total": 3
     },
     {
       "repo": "free-llm-apis-live",
@@ -808,10 +834,10 @@
       "title": "LLM API Pricing Tracker — Daily Cost per 1M Tokens & Context Comparison",
       "url": "https://oneforallhub.github.io/llm-pricing-tracker/",
       "type": "Main Hub",
-      "daily": 0,
-      "weekly": 6,
-      "monthly": 6,
-      "total": 6
+      "daily": 1,
+      "weekly": 7,
+      "monthly": 7,
+      "total": 7
     },
     {
       "repo": "llm-pricing-tracker",
