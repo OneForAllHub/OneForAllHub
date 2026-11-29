@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-11-28T18:31:44Z",
+  "updated_at": "2026-11-29T00:35:48Z",
   "totals": {
     "repos_count": 17,
     "pages_count": 56,
-    "pages_daily": 7,
-    "pages_weekly": 59,
-    "pages_monthly": 59,
-    "pages_all_time": 72,
+    "pages_daily": 0,
+    "pages_weekly": 62,
+    "pages_monthly": 62,
+    "pages_all_time": 75,
     "repos_daily": 0,
-    "repos_weekly": 250,
+    "repos_weekly": 232,
     "repos_monthly": 419,
     "repos_uniques_monthly": 236,
     "total_stars": 6
   },
   "dates_30": [
-    "2026-10-30",
     "2026-10-31",
     "2026-11-01",
     "2026-11-02",
@@ -43,10 +42,10 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "page_series_30": [
-    0,
     0,
     0,
     0,
@@ -75,10 +74,10 @@
     3,
     2,
     5,
-    7
+    10,
+    0
   ],
   "repo_series_30": [
-    0,
     0,
     0,
     0,
@@ -107,6 +106,7 @@
     47,
     30,
     35,
+    0,
     0
   ],
   "repositories": [
@@ -116,13 +116,13 @@
       "description": "HotaruNet v2.3.45 — Autonomous zero-config Android & Windows VPN (VLESS REALITY, Hysteria 2, WARP, XHTTP) with Per-App Direct Bypass, <2s warm reconnect, live route switching, Wintun TUN, System Tray & No Proxy SOCKS5/HTTP. فیلترشکن هوشمند و رایگان اندروید و ویندوز",
       "homepage": "https://oneforallhub.github.io/HotaruNet/",
       "daily_views": 0,
-      "weekly_views": 196,
+      "weekly_views": 178,
       "monthly_views": 362,
-      "weekly_uniques": 118,
+      "weekly_uniques": 105,
       "monthly_uniques": 195,
       "clones_14d": 186,
       "stars": 6,
-      "forks": 0,
+      "forks": 1,
       "referrers": [
         {
           "referrer": "github.com",
@@ -738,10 +738,10 @@
       "title": "Free LLM APIs Live — Auto-Verified Free AI Models & Endpoints",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/",
       "type": "Main Hub",
-      "daily": 3,
-      "weekly": 14,
-      "monthly": 14,
-      "total": 14
+      "daily": 0,
+      "weekly": 16,
+      "monthly": 16,
+      "total": 16
     },
     {
       "repo": "free-llm-apis-live",
@@ -750,10 +750,10 @@
       "title": "Top 10 Free LLM API Providers (OpenAI-Compatible) — Live Health Status",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/free-llm-providers.html",
       "type": "SEO Page",
-      "daily": 2,
-      "weekly": 5,
-      "monthly": 5,
-      "total": 5
+      "daily": 0,
+      "weekly": 6,
+      "monthly": 6,
+      "total": 6
     },
     {
       "repo": "free-llm-apis-live",
@@ -762,7 +762,7 @@
       "title": "Free baidu LLM API Models (1 Active Endpoints)",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/baidu-free-models.html",
       "type": "SEO Page",
-      "daily": 1,
+      "daily": 0,
       "weekly": 3,
       "monthly": 3,
       "total": 3
@@ -834,7 +834,7 @@
       "title": "LLM API Pricing Tracker — Daily Cost per 1M Tokens & Context Comparison",
       "url": "https://oneforallhub.github.io/llm-pricing-tracker/",
       "type": "Main Hub",
-      "daily": 1,
+      "daily": 0,
       "weekly": 7,
       "monthly": 7,
       "total": 7
