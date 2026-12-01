@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-01T01:01:43Z",
+  "updated_at": "2026-12-01T08:02:32Z",
   "totals": {
     "repos_count": 17,
     "pages_count": 56,
-    "pages_daily": 0,
-    "pages_weekly": 21,
-    "pages_monthly": 63,
-    "pages_all_time": 76,
+    "pages_daily": 1,
+    "pages_weekly": 22,
+    "pages_monthly": 64,
+    "pages_all_time": 77,
     "repos_daily": 0,
-    "repos_weekly": 191,
-    "repos_monthly": 498,
-    "repos_uniques_monthly": 284,
+    "repos_weekly": 212,
+    "repos_monthly": 519,
+    "repos_uniques_monthly": 299,
     "total_stars": 7
   },
   "dates_30": [
@@ -75,7 +75,7 @@
     10,
     0,
     1,
-    0
+    1
   ],
   "repo_series_30": [
     0,
@@ -106,7 +106,7 @@
     35,
     54,
     25,
-    0,
+    21,
     0
   ],
   "repositories": [
@@ -116,17 +116,17 @@
       "description": "HotaruNet v2.3.45 — Autonomous zero-config Android & Windows VPN (VLESS REALITY, Hysteria 2, WARP, XHTTP) with Per-App Direct Bypass, <2s warm reconnect, live route switching, Wintun TUN, System Tray & No Proxy SOCKS5/HTTP. فیلترشکن هوشمند و رایگان اندروید و ویندوز",
       "homepage": "https://oneforallhub.github.io/HotaruNet/",
       "daily_views": 0,
-      "weekly_views": 157,
-      "monthly_views": 437,
-      "weekly_uniques": 98,
-      "monthly_uniques": 239,
-      "clones_14d": 197,
+      "weekly_views": 175,
+      "monthly_views": 455,
+      "weekly_uniques": 111,
+      "monthly_uniques": 252,
+      "clones_14d": 222,
       "stars": 7,
       "forks": 1,
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 43
+          "count": 44
         },
         {
           "referrer": "lowendtalk.com",
@@ -152,17 +152,17 @@
       "description": "Live auto-updated directory of free LLM APIs & AI models with automated status checks, context windows, and JSON/CSV feeds.",
       "homepage": "https://oneforallhub.github.io/free-llm-apis-live/",
       "daily_views": 0,
-      "weekly_views": 6,
-      "monthly_views": 14,
-      "weekly_uniques": 6,
-      "monthly_uniques": 13,
-      "clones_14d": 477,
+      "weekly_views": 7,
+      "monthly_views": 15,
+      "weekly_uniques": 7,
+      "monthly_uniques": 14,
+      "clones_14d": 524,
       "stars": 0,
       "forks": 0,
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 3
+          "count": 4
         }
       ]
     },
@@ -176,13 +176,33 @@
       "monthly_views": 10,
       "weekly_uniques": 3,
       "monthly_uniques": 8,
-      "clones_14d": 503,
+      "clones_14d": 546,
       "stars": 0,
       "forks": 0,
       "referrers": [
         {
           "referrer": "github.com",
           "count": 9
+        }
+      ]
+    },
+    {
+      "repo": "daily-cve-security-feed",
+      "url": "https://github.com/OneForAllHub/daily-cve-security-feed",
+      "description": "Automated daily cybersecurity feed tracking CISA Known Exploited Vulnerabilities (KEV) and critical GitHub Security Advisories with JSON & RSS feeds.",
+      "homepage": "https://oneforallhub.github.io/daily-cve-security-feed/",
+      "daily_views": 0,
+      "weekly_views": 3,
+      "monthly_views": 9,
+      "weekly_uniques": 2,
+      "monthly_uniques": 8,
+      "clones_14d": 571,
+      "stars": 0,
+      "forks": 0,
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 3
         }
       ]
     },
@@ -197,26 +217,6 @@
       "weekly_uniques": 1,
       "monthly_uniques": 1,
       "clones_14d": 16,
-      "stars": 0,
-      "forks": 0,
-      "referrers": [
-        {
-          "referrer": "github.com",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "repo": "daily-cve-security-feed",
-      "url": "https://github.com/OneForAllHub/daily-cve-security-feed",
-      "description": "Automated daily cybersecurity feed tracking CISA Known Exploited Vulnerabilities (KEV) and critical GitHub Security Advisories with JSON & RSS feeds.",
-      "homepage": "https://oneforallhub.github.io/daily-cve-security-feed/",
-      "daily_views": 0,
-      "weekly_views": 1,
-      "monthly_views": 7,
-      "weekly_uniques": 1,
-      "monthly_uniques": 7,
-      "clones_14d": 518,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -271,7 +271,7 @@
       "monthly_views": 3,
       "weekly_uniques": 1,
       "monthly_uniques": 3,
-      "clones_14d": 554,
+      "clones_14d": 621,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -286,7 +286,7 @@
       "monthly_views": 2,
       "weekly_uniques": 1,
       "monthly_uniques": 1,
-      "clones_14d": 19,
+      "clones_14d": 20,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -306,7 +306,7 @@
       "monthly_views": 2,
       "weekly_uniques": 1,
       "monthly_uniques": 2,
-      "clones_14d": 479,
+      "clones_14d": 557,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -321,7 +321,7 @@
       "monthly_views": 2,
       "weekly_uniques": 1,
       "monthly_uniques": 2,
-      "clones_14d": 405,
+      "clones_14d": 452,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -341,7 +341,7 @@
       "monthly_views": 2,
       "weekly_uniques": 0,
       "monthly_uniques": 2,
-      "clones_14d": 472,
+      "clones_14d": 540,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -431,7 +431,7 @@
       "monthly_views": 0,
       "weekly_uniques": 0,
       "monthly_uniques": 0,
-      "clones_14d": 426,
+      "clones_14d": 501,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -442,32 +442,32 @@
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet",
       "title": "Overview",
-      "count": 148,
-      "uniques": 105,
+      "count": 150,
+      "uniques": 107,
       "url": "https://github.com/OneForAllHub/HotaruNet"
     },
     {
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/releases/tag/v2.3.44",
       "title": "/releases/tag/v2.3.44",
-      "count": 74,
-      "uniques": 58,
+      "count": 76,
+      "uniques": 59,
       "url": "https://github.com/OneForAllHub/HotaruNet/releases/tag/v2.3.44"
     },
     {
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/releases/tag/v2.3.43",
       "title": "/releases/tag/v2.3.43",
-      "count": 53,
-      "uniques": 39,
+      "count": 54,
+      "uniques": 40,
       "url": "https://github.com/OneForAllHub/HotaruNet/releases/tag/v2.3.43"
     },
     {
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/releases/tag/v2.3.45",
       "title": "/releases/tag/v2.3.45",
-      "count": 42,
-      "uniques": 30,
+      "count": 53,
+      "uniques": 40,
       "url": "https://github.com/OneForAllHub/HotaruNet/releases/tag/v2.3.45"
     },
     {
@@ -482,16 +482,16 @@
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/releases",
       "title": "/releases",
-      "count": 16,
-      "uniques": 13,
+      "count": 18,
+      "uniques": 14,
       "url": "https://github.com/OneForAllHub/HotaruNet/releases"
     },
     {
       "repo": "free-llm-apis-live",
       "path": "/OneForAllHub/free-llm-apis-live",
       "title": "Overview",
-      "count": 13,
-      "uniques": 12,
+      "count": 14,
+      "uniques": 13,
       "url": "https://github.com/OneForAllHub/free-llm-apis-live"
     },
     {
@@ -519,6 +519,14 @@
       "url": "https://github.com/C:/Users/marco/Documents/dsa.html"
     },
     {
+      "repo": "daily-cve-security-feed",
+      "path": "/OneForAllHub/daily-cve-security-feed",
+      "title": "Overview",
+      "count": 6,
+      "uniques": 5,
+      "url": "https://github.com/OneForAllHub/daily-cve-security-feed"
+    },
+    {
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/tree/main/V2rayNG",
       "title": "/tree/main/V2rayNG",
@@ -533,14 +541,6 @@
       "count": 5,
       "uniques": 4,
       "url": "https://github.com/OneForAllHub/HotaruNet/tree/main/assets/screenshots"
-    },
-    {
-      "repo": "daily-cve-security-feed",
-      "path": "/OneForAllHub/daily-cve-security-feed",
-      "title": "Overview",
-      "count": 4,
-      "uniques": 4,
-      "url": "https://github.com/OneForAllHub/daily-cve-security-feed"
     },
     {
       "repo": "trending-ai-mcp-radar",
@@ -839,10 +839,10 @@
       "title": "LLM API Pricing Tracker — Daily Cost per 1M Tokens & Context Comparison",
       "url": "https://oneforallhub.github.io/llm-pricing-tracker/",
       "type": "Main Hub",
-      "daily": 0,
-      "weekly": 2,
-      "monthly": 7,
-      "total": 7
+      "daily": 1,
+      "weekly": 3,
+      "monthly": 8,
+      "total": 8
     },
     {
       "repo": "llm-pricing-tracker",
