@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-11-30T18:52:06Z",
+  "updated_at": "2026-12-01T01:01:43Z",
   "totals": {
     "repos_count": 17,
     "pages_count": 56,
-    "pages_daily": 1,
-    "pages_weekly": 30,
+    "pages_daily": 0,
+    "pages_weekly": 21,
     "pages_monthly": 63,
     "pages_all_time": 76,
     "repos_daily": 0,
-    "repos_weekly": 258,
+    "repos_weekly": 191,
     "repos_monthly": 498,
     "repos_uniques_monthly": 284,
     "total_stars": 7
   },
   "dates_30": [
-    "2026-11-01",
     "2026-11-02",
     "2026-11-03",
     "2026-11-04",
@@ -43,10 +42,10 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "page_series_30": [
-    0,
     0,
     0,
     0,
@@ -75,10 +74,10 @@
     5,
     10,
     0,
-    1
+    1,
+    0
   ],
   "repo_series_30": [
-    0,
     0,
     0,
     0,
@@ -107,6 +106,7 @@
     35,
     54,
     25,
+    0,
     0
   ],
   "repositories": [
@@ -116,9 +116,9 @@
       "description": "HotaruNet v2.3.45 — Autonomous zero-config Android & Windows VPN (VLESS REALITY, Hysteria 2, WARP, XHTTP) with Per-App Direct Bypass, <2s warm reconnect, live route switching, Wintun TUN, System Tray & No Proxy SOCKS5/HTTP. فیلترشکن هوشمند و رایگان اندروید و ویندوز",
       "homepage": "https://oneforallhub.github.io/HotaruNet/",
       "daily_views": 0,
-      "weekly_views": 214,
+      "weekly_views": 157,
       "monthly_views": 437,
-      "weekly_uniques": 129,
+      "weekly_uniques": 98,
       "monthly_uniques": 239,
       "clones_14d": 197,
       "stars": 7,
@@ -152,9 +152,9 @@
       "description": "Live auto-updated directory of free LLM APIs & AI models with automated status checks, context windows, and JSON/CSV feeds.",
       "homepage": "https://oneforallhub.github.io/free-llm-apis-live/",
       "daily_views": 0,
-      "weekly_views": 12,
+      "weekly_views": 6,
       "monthly_views": 14,
-      "weekly_uniques": 11,
+      "weekly_uniques": 6,
       "monthly_uniques": 13,
       "clones_14d": 477,
       "stars": 0,
@@ -212,9 +212,9 @@
       "description": "Automated daily cybersecurity feed tracking CISA Known Exploited Vulnerabilities (KEV) and critical GitHub Security Advisories with JSON & RSS feeds.",
       "homepage": "https://oneforallhub.github.io/daily-cve-security-feed/",
       "daily_views": 0,
-      "weekly_views": 5,
+      "weekly_views": 1,
       "monthly_views": 7,
-      "weekly_uniques": 5,
+      "weekly_uniques": 1,
       "monthly_uniques": 7,
       "clones_14d": 518,
       "stars": 0,
@@ -743,8 +743,8 @@
       "title": "Free LLM APIs Live — Auto-Verified Free AI Models & Endpoints",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/",
       "type": "Main Hub",
-      "daily": 1,
-      "weekly": 12,
+      "daily": 0,
+      "weekly": 9,
       "monthly": 17,
       "total": 17
     },
@@ -756,7 +756,7 @@
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/free-llm-providers.html",
       "type": "SEO Page",
       "daily": 0,
-      "weekly": 6,
+      "weekly": 4,
       "monthly": 6,
       "total": 6
     },
@@ -768,7 +768,7 @@
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/baidu-free-models.html",
       "type": "SEO Page",
       "daily": 0,
-      "weekly": 3,
+      "weekly": 1,
       "monthly": 3,
       "total": 3
     },
@@ -840,7 +840,7 @@
       "url": "https://oneforallhub.github.io/llm-pricing-tracker/",
       "type": "Main Hub",
       "daily": 0,
-      "weekly": 3,
+      "weekly": 2,
       "monthly": 7,
       "total": 7
     },
@@ -1224,7 +1224,7 @@
       "url": "https://oneforallhub.github.io/daily-cve-security-feed/",
       "type": "Main Hub",
       "daily": 0,
-      "weekly": 2,
+      "weekly": 1,
       "monthly": 7,
       "total": 7
     },
