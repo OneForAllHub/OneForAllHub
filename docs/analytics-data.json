@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:28:36Z",
+  "updated_at": "2026-12-02T07:59:38Z",
   "totals": {
     "repos_count": 17,
     "pages_count": 56,
@@ -8,9 +8,9 @@
     "pages_monthly": 64,
     "pages_all_time": 77,
     "repos_daily": 0,
-    "repos_weekly": 165,
-    "repos_monthly": 519,
-    "repos_uniques_monthly": 299,
+    "repos_weekly": 169,
+    "repos_monthly": 523,
+    "repos_uniques_monthly": 303,
     "total_stars": 8
   },
   "dates_30": [
@@ -106,7 +106,7 @@
     54,
     25,
     21,
-    0,
+    4,
     0
   ],
   "repositories": [
@@ -156,13 +156,33 @@
       "monthly_views": 15,
       "weekly_uniques": 5,
       "monthly_uniques": 14,
-      "clones_14d": 524,
+      "clones_14d": 596,
       "stars": 0,
       "forks": 0,
       "referrers": [
         {
           "referrer": "github.com",
           "count": 4
+        }
+      ]
+    },
+    {
+      "repo": "daily-cve-security-feed",
+      "url": "https://github.com/OneForAllHub/daily-cve-security-feed",
+      "description": "Automated daily cybersecurity feed tracking CISA Known Exploited Vulnerabilities (KEV) and critical GitHub Security Advisories with JSON & RSS feeds.",
+      "homepage": "https://oneforallhub.github.io/daily-cve-security-feed/",
+      "daily_views": 0,
+      "weekly_views": 6,
+      "monthly_views": 12,
+      "weekly_uniques": 5,
+      "monthly_uniques": 11,
+      "clones_14d": 638,
+      "stars": 0,
+      "forks": 0,
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 3
         }
       ]
     },
@@ -176,33 +196,13 @@
       "monthly_views": 10,
       "weekly_uniques": 2,
       "monthly_uniques": 8,
-      "clones_14d": 546,
+      "clones_14d": 597,
       "stars": 0,
       "forks": 0,
       "referrers": [
         {
           "referrer": "github.com",
           "count": 9
-        }
-      ]
-    },
-    {
-      "repo": "daily-cve-security-feed",
-      "url": "https://github.com/OneForAllHub/daily-cve-security-feed",
-      "description": "Automated daily cybersecurity feed tracking CISA Known Exploited Vulnerabilities (KEV) and critical GitHub Security Advisories with JSON & RSS feeds.",
-      "homepage": "https://oneforallhub.github.io/daily-cve-security-feed/",
-      "daily_views": 0,
-      "weekly_views": 3,
-      "monthly_views": 9,
-      "weekly_uniques": 2,
-      "monthly_uniques": 8,
-      "clones_14d": 571,
-      "stars": 0,
-      "forks": 0,
-      "referrers": [
-        {
-          "referrer": "github.com",
-          "count": 3
         }
       ]
     },
@@ -236,7 +236,7 @@
       "monthly_views": 5,
       "weekly_uniques": 1,
       "monthly_uniques": 2,
-      "clones_14d": 9,
+      "clones_14d": 10,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -256,7 +256,7 @@
       "monthly_views": 3,
       "weekly_uniques": 0,
       "monthly_uniques": 1,
-      "clones_14d": 6,
+      "clones_14d": 7,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -286,7 +286,7 @@
       "monthly_views": 2,
       "weekly_uniques": 1,
       "monthly_uniques": 1,
-      "clones_14d": 20,
+      "clones_14d": 21,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -306,7 +306,7 @@
       "monthly_views": 2,
       "weekly_uniques": 1,
       "monthly_uniques": 2,
-      "clones_14d": 557,
+      "clones_14d": 597,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -321,7 +321,7 @@
       "monthly_views": 2,
       "weekly_uniques": 1,
       "monthly_uniques": 2,
-      "clones_14d": 452,
+      "clones_14d": 497,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -361,7 +361,7 @@
       "monthly_views": 1,
       "weekly_uniques": 1,
       "monthly_uniques": 1,
-      "clones_14d": 5,
+      "clones_14d": 6,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -392,6 +392,26 @@
       ]
     },
     {
+      "repo": "llm-pricing-tracker",
+      "url": "https://github.com/OneForAllHub/llm-pricing-tracker",
+      "description": "Daily auto-updated LLM API pricing, context window, and cost-per-1M-tokens comparison across OpenAI, Anthropic, Google, DeepSeek, Meta & more.",
+      "homepage": "https://oneforallhub.github.io/llm-pricing-tracker/",
+      "daily_views": 0,
+      "weekly_views": 1,
+      "monthly_views": 1,
+      "weekly_uniques": 1,
+      "monthly_uniques": 1,
+      "clones_14d": 572,
+      "stars": 0,
+      "forks": 0,
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 1
+        }
+      ]
+    },
+    {
       "repo": "verified-public-apis",
       "url": "https://github.com/OneForAllHub/verified-public-apis",
       "description": "Auto-verified directory of free public APIs (no-auth & API-key) with daily automated uptime monitoring, latency checks, and JSON feeds.",
@@ -401,7 +421,7 @@
       "monthly_views": 1,
       "weekly_uniques": 0,
       "monthly_uniques": 1,
-      "clones_14d": 485,
+      "clones_14d": 522,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -416,22 +436,7 @@
       "monthly_views": 0,
       "weekly_uniques": 0,
       "monthly_uniques": 0,
-      "clones_14d": 5,
-      "stars": 0,
-      "forks": 0,
-      "referrers": []
-    },
-    {
-      "repo": "llm-pricing-tracker",
-      "url": "https://github.com/OneForAllHub/llm-pricing-tracker",
-      "description": "Daily auto-updated LLM API pricing, context window, and cost-per-1M-tokens comparison across OpenAI, Anthropic, Google, DeepSeek, Meta & more.",
-      "homepage": "https://oneforallhub.github.io/llm-pricing-tracker/",
-      "daily_views": 0,
-      "weekly_views": 0,
-      "monthly_views": 0,
-      "weekly_uniques": 0,
-      "monthly_uniques": 0,
-      "clones_14d": 501,
+      "clones_14d": 6,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -511,20 +516,20 @@
       "url": "https://github.com/OneForAllHub/HotaruNet/blob/main/README.fa.md"
     },
     {
+      "repo": "daily-cve-security-feed",
+      "path": "/OneForAllHub/daily-cve-security-feed",
+      "title": "Overview",
+      "count": 8,
+      "uniques": 7,
+      "url": "https://github.com/OneForAllHub/daily-cve-security-feed"
+    },
+    {
       "repo": "HotaruNet",
       "path": "/C:/Users/marco/Documents/dsa.html",
       "title": "ts/dsa.html",
       "count": 7,
       "uniques": 1,
       "url": "https://github.com/C:/Users/marco/Documents/dsa.html"
-    },
-    {
-      "repo": "daily-cve-security-feed",
-      "path": "/OneForAllHub/daily-cve-security-feed",
-      "title": "Overview",
-      "count": 6,
-      "uniques": 5,
-      "url": "https://github.com/OneForAllHub/daily-cve-security-feed"
     },
     {
       "repo": "HotaruNet",
@@ -664,6 +669,14 @@
     },
     {
       "repo": "daily-cve-security-feed",
+      "path": "/OneForAllHub/daily-cve-security-feed/commit/be9c7070768bf84f6d1a1a104f15183add5a4d04",
+      "title": "/commit/be9c7070768bf84f6d1a1a104f15183add5a4d04",
+      "count": 1,
+      "uniques": 1,
+      "url": "https://github.com/OneForAllHub/daily-cve-security-feed/commit/be9c7070768bf84f6d1a1a104f15183add5a4d04"
+    },
+    {
+      "repo": "daily-cve-security-feed",
       "path": "/OneForAllHub/daily-cve-security-feed/tree/main/data",
       "title": "/tree/main/data",
       "count": 1,
@@ -701,6 +714,14 @@
       "count": 1,
       "uniques": 1,
       "url": "https://github.com/OneForAllHub/free-llm-apis-live/deployments/github-pages"
+    },
+    {
+      "repo": "llm-pricing-tracker",
+      "path": "/OneForAllHub/llm-pricing-tracker",
+      "title": "Overview",
+      "count": 1,
+      "uniques": 1,
+      "url": "https://github.com/OneForAllHub/llm-pricing-tracker"
     },
     {
       "repo": "verified-public-apis",
