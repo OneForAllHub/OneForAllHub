@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:48:59Z",
+  "updated_at": "2026-12-03T19:36:20Z",
   "totals": {
     "repos_count": 17,
     "pages_count": 56,
@@ -8,9 +8,9 @@
     "pages_monthly": 80,
     "pages_all_time": 93,
     "repos_daily": 0,
-    "repos_weekly": 146,
-    "repos_monthly": 530,
-    "repos_uniques_monthly": 310,
+    "repos_weekly": 200,
+    "repos_monthly": 584,
+    "repos_uniques_monthly": 345,
     "total_stars": 9
   },
   "dates_30": [
@@ -105,8 +105,8 @@
     54,
     25,
     21,
-    5,
-    6,
+    31,
+    34,
     0
   ],
   "repositories": [
@@ -116,33 +116,33 @@
       "description": "Autonomous zero-config Android & Windows VPN client (VLESS REALITY, Cloudflare MASQUE HTTP/3, AmneziaWG, WireGuard, Outline, Hysteria 2, XHTTP, Wintun) with Gaming Mode 10s ping stability, live method badge & auto-failover. فیلترشکن هوشمند، گیمینگ و رایگان اندروید و ویندوز",
       "homepage": "https://oneforallhub.github.io/HotaruNet/",
       "daily_views": 0,
-      "weekly_views": 117,
-      "monthly_views": 455,
-      "weekly_uniques": 74,
-      "monthly_uniques": 252,
-      "clones_14d": 222,
+      "weekly_views": 170,
+      "monthly_views": 508,
+      "weekly_uniques": 108,
+      "monthly_uniques": 286,
+      "clones_14d": 241,
       "stars": 9,
       "forks": 1,
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 44
+          "count": 51
         },
         {
           "referrer": "lowendtalk.com",
           "count": 9
         },
         {
+          "referrer": "xdaforums.com",
+          "count": 7
+        },
+        {
           "referrer": "elevenforum.com",
           "count": 7
         },
         {
-          "referrer": "xdaforums.com",
-          "count": 6
-        },
-        {
           "referrer": "alternativeto.net",
-          "count": 3
+          "count": 4
         }
       ]
     },
@@ -196,13 +196,13 @@
       "monthly_views": 10,
       "weekly_uniques": 2,
       "monthly_uniques": 8,
-      "clones_14d": 597,
+      "clones_14d": 615,
       "stars": 0,
       "forks": 0,
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 9
+          "count": 8
         }
       ]
     },
@@ -252,11 +252,11 @@
       "description": "Daily auto-updated radar of fastest-growing AI Agents, MCP Servers, and LLM open-source repositories on GitHub with star velocity tracking.",
       "homepage": "https://oneforallhub.github.io/trending-ai-mcp-radar/",
       "daily_views": 0,
-      "weekly_views": 1,
-      "monthly_views": 4,
-      "weekly_uniques": 1,
-      "monthly_uniques": 4,
-      "clones_14d": 672,
+      "weekly_views": 2,
+      "monthly_views": 5,
+      "weekly_uniques": 2,
+      "monthly_uniques": 5,
+      "clones_14d": 721,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -341,7 +341,7 @@
       "monthly_views": 2,
       "weekly_uniques": 0,
       "monthly_uniques": 2,
-      "clones_14d": 566,
+      "clones_14d": 601,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -421,7 +421,7 @@
       "monthly_views": 1,
       "weekly_uniques": 0,
       "monthly_uniques": 1,
-      "clones_14d": 522,
+      "clones_14d": 561,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -436,7 +436,7 @@
       "monthly_views": 0,
       "weekly_uniques": 0,
       "monthly_uniques": 0,
-      "clones_14d": 6,
+      "clones_14d": 7,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -447,33 +447,41 @@
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet",
       "title": "Overview",
-      "count": 150,
-      "uniques": 107,
+      "count": 167,
+      "uniques": 120,
       "url": "https://github.com/OneForAllHub/HotaruNet"
     },
     {
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/releases/tag/v2.3.44",
       "title": "/releases/tag/v2.3.44",
-      "count": 76,
-      "uniques": 59,
+      "count": 82,
+      "uniques": 64,
       "url": "https://github.com/OneForAllHub/HotaruNet/releases/tag/v2.3.44"
-    },
-    {
-      "repo": "HotaruNet",
-      "path": "/OneForAllHub/HotaruNet/releases/tag/v2.3.43",
-      "title": "/releases/tag/v2.3.43",
-      "count": 54,
-      "uniques": 40,
-      "url": "https://github.com/OneForAllHub/HotaruNet/releases/tag/v2.3.43"
     },
     {
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/releases/tag/v2.3.45",
       "title": "/releases/tag/v2.3.45",
-      "count": 53,
-      "uniques": 40,
+      "count": 70,
+      "uniques": 54,
       "url": "https://github.com/OneForAllHub/HotaruNet/releases/tag/v2.3.45"
+    },
+    {
+      "repo": "HotaruNet",
+      "path": "/OneForAllHub/HotaruNet/releases/tag/v2.3.43",
+      "title": "/releases/tag/v2.3.43",
+      "count": 55,
+      "uniques": 41,
+      "url": "https://github.com/OneForAllHub/HotaruNet/releases/tag/v2.3.43"
+    },
+    {
+      "repo": "HotaruNet",
+      "path": "/OneForAllHub/HotaruNet/releases",
+      "title": "/releases",
+      "count": 26,
+      "uniques": 21,
+      "url": "https://github.com/OneForAllHub/HotaruNet/releases"
     },
     {
       "repo": "free-llm-apis-live",
@@ -493,22 +501,6 @@
     },
     {
       "repo": "HotaruNet",
-      "path": "/OneForAllHub/HotaruNet/releases",
-      "title": "/releases",
-      "count": 18,
-      "uniques": 14,
-      "url": "https://github.com/OneForAllHub/HotaruNet/releases"
-    },
-    {
-      "repo": "OneForAllHub",
-      "path": "/OneForAllHub/OneForAllHub",
-      "title": "Overview",
-      "count": 10,
-      "uniques": 8,
-      "url": "https://github.com/OneForAllHub/OneForAllHub"
-    },
-    {
-      "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/blob/main/README.fa.md",
       "title": "/blob/main/README.fa.md",
       "count": 10,
@@ -522,6 +514,14 @@
       "count": 9,
       "uniques": 8,
       "url": "https://github.com/OneForAllHub/daily-cve-security-feed"
+    },
+    {
+      "repo": "OneForAllHub",
+      "path": "/OneForAllHub/OneForAllHub",
+      "title": "Overview",
+      "count": 9,
+      "uniques": 7,
+      "url": "https://github.com/OneForAllHub/OneForAllHub"
     },
     {
       "repo": "HotaruNet",
@@ -540,20 +540,20 @@
       "url": "https://github.com/OneForAllHub/HotaruNet/tree/main/V2rayNG"
     },
     {
+      "repo": "trending-ai-mcp-radar",
+      "path": "/OneForAllHub/trending-ai-mcp-radar",
+      "title": "Overview",
+      "count": 5,
+      "uniques": 5,
+      "url": "https://github.com/OneForAllHub/trending-ai-mcp-radar"
+    },
+    {
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/tree/main/assets/screenshots",
       "title": "/tree/main/assets/screenshots",
       "count": 5,
       "uniques": 4,
       "url": "https://github.com/OneForAllHub/HotaruNet/tree/main/assets/screenshots"
-    },
-    {
-      "repo": "trending-ai-mcp-radar",
-      "path": "/OneForAllHub/trending-ai-mcp-radar",
-      "title": "Overview",
-      "count": 4,
-      "uniques": 4,
-      "url": "https://github.com/OneForAllHub/trending-ai-mcp-radar"
     },
     {
       "repo": "winget-pkgs",
