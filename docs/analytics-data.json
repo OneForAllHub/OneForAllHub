@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-12-02T19:43:00Z",
+  "updated_at": "2026-12-03T01:50:01Z",
   "totals": {
     "repos_count": 17,
     "pages_count": 56,
-    "pages_daily": 10,
-    "pages_weekly": 29,
-    "pages_monthly": 74,
-    "pages_all_time": 87,
+    "pages_daily": 1,
+    "pages_weekly": 31,
+    "pages_monthly": 78,
+    "pages_all_time": 91,
     "repos_daily": 0,
-    "repos_weekly": 170,
+    "repos_weekly": 140,
     "repos_monthly": 524,
     "repos_uniques_monthly": 304,
-    "total_stars": 8
+    "total_stars": 9
   },
   "dates_30": [
-    "2026-11-03",
     "2026-11-04",
     "2026-11-05",
     "2026-11-06",
@@ -43,10 +42,10 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
   "page_series_30": [
-    0,
     0,
     0,
     0,
@@ -75,10 +74,10 @@
     0,
     1,
     1,
-    10
+    13,
+    1
   ],
   "repo_series_30": [
-    0,
     0,
     0,
     0,
@@ -107,21 +106,22 @@
     25,
     21,
     5,
+    0,
     0
   ],
   "repositories": [
     {
       "repo": "HotaruNet",
       "url": "https://github.com/OneForAllHub/HotaruNet",
-      "description": "HotaruNet v2.3.45 — Autonomous zero-config Android & Windows VPN (VLESS REALITY, Hysteria 2, WARP, XHTTP) with Per-App Direct Bypass, <2s warm reconnect, live route switching, Wintun TUN, System Tray & No Proxy SOCKS5/HTTP. فیلترشکن هوشمند و رایگان اندروید و ویندوز",
+      "description": "Autonomous zero-config Android & Windows VPN client (VLESS REALITY, Cloudflare MASQUE HTTP/3, AmneziaWG, WireGuard, Outline, Hysteria 2, XHTTP, Wintun) with Gaming Mode 10s ping stability, live method badge & auto-failover. فیلترشکن هوشمند، گیمینگ و رایگان اندروید و ویندوز",
       "homepage": "https://oneforallhub.github.io/HotaruNet/",
       "daily_views": 0,
-      "weekly_views": 147,
+      "weekly_views": 117,
       "monthly_views": 455,
-      "weekly_uniques": 93,
+      "weekly_uniques": 74,
       "monthly_uniques": 252,
       "clones_14d": 222,
-      "stars": 8,
+      "stars": 9,
       "forks": 1,
       "referrers": [
         {
@@ -764,10 +764,10 @@
       "title": "Free LLM APIs Live — Auto-Verified Free AI Models & Endpoints",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/",
       "type": "Main Hub",
-      "daily": 3,
-      "weekly": 11,
-      "monthly": 20,
-      "total": 20
+      "daily": 1,
+      "weekly": 13,
+      "monthly": 22,
+      "total": 22
     },
     {
       "repo": "free-llm-apis-live",
@@ -777,9 +777,9 @@
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/free-llm-providers.html",
       "type": "SEO Page",
       "daily": 0,
-      "weekly": 4,
-      "monthly": 6,
-      "total": 6
+      "weekly": 5,
+      "monthly": 7,
+      "total": 7
     },
     {
       "repo": "free-llm-apis-live",
@@ -788,10 +788,10 @@
       "title": "Free baidu LLM API Models (1 Active Endpoints)",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/baidu-free-models.html",
       "type": "SEO Page",
-      "daily": 1,
-      "weekly": 2,
-      "monthly": 4,
-      "total": 4
+      "daily": 0,
+      "weekly": 3,
+      "monthly": 5,
+      "total": 5
     },
     {
       "repo": "free-llm-apis-live",
@@ -800,7 +800,7 @@
       "title": "Free google LLM API Models (4 Active Endpoints)",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/google-free-models.html",
       "type": "SEO Page",
-      "daily": 1,
+      "daily": 0,
       "weekly": 1,
       "monthly": 1,
       "total": 1
@@ -812,7 +812,7 @@
       "title": "Free liquid LLM API Models (1 Active Endpoints)",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/liquid-free-models.html",
       "type": "SEO Page",
-      "daily": 1,
+      "daily": 0,
       "weekly": 2,
       "monthly": 2,
       "total": 2
@@ -824,8 +824,8 @@
       "title": "Free nvidia LLM API Models (4 Active Endpoints)",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/nvidia-free-models.html",
       "type": "SEO Page",
-      "daily": 1,
-      "weekly": 2,
+      "daily": 0,
+      "weekly": 1,
       "monthly": 2,
       "total": 2
     },
@@ -836,7 +836,7 @@
       "title": "Free openrouter LLM API Models (1 Active Endpoints)",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/openrouter-free-models.html",
       "type": "SEO Page",
-      "daily": 1,
+      "daily": 0,
       "weekly": 1,
       "monthly": 1,
       "total": 1
@@ -848,7 +848,7 @@
       "title": "Free recursive LLM API Models (1 Active Endpoints)",
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/recursive-free-models.html",
       "type": "SEO Page",
-      "daily": 1,
+      "daily": 0,
       "weekly": 1,
       "monthly": 1,
       "total": 1
@@ -860,7 +860,7 @@
       "title": "LLM API Pricing Tracker — Daily Cost per 1M Tokens & Context Comparison",
       "url": "https://oneforallhub.github.io/llm-pricing-tracker/",
       "type": "Main Hub",
-      "daily": 1,
+      "daily": 0,
       "weekly": 4,
       "monthly": 9,
       "total": 9
@@ -1245,7 +1245,7 @@
       "url": "https://oneforallhub.github.io/daily-cve-security-feed/",
       "type": "Main Hub",
       "daily": 0,
-      "weekly": 1,
+      "weekly": 0,
       "monthly": 7,
       "total": 7
     },

@@ -10,7 +10,7 @@ Auto-updated open-source datasets, live developer directories, security intellig
 
 | Project | Description | Stars |
 | --- | --- | ---: |
-| [HotaruNet](https://github.com/OneForAllHub/HotaruNet) | HotaruNet v2.3.45 — Autonomous zero-config Android & Windows VPN (VLESS REALITY, Hysteria 2, WARP, XHTTP) with Per-App Direct Bypass, <2s warm reconnect, live route switching, Wintun TUN, System Tray & No Proxy SOCKS5/HTTP. فیلترشکن هوشمند و رایگان اندروید و ویندوز | ★ 8 |
+| [HotaruNet](https://github.com/OneForAllHub/HotaruNet) | Autonomous zero-config Android & Windows VPN client (VLESS REALITY, Cloudflare MASQUE HTTP/3, AmneziaWG, WireGuard, Outline, Hysteria 2, XHTTP, Wintun) with Gaming Mode 10s ping stability, live method badge & auto-failover. فیلترشکن هوشمند، گیمینگ و رایگان اندروید و ویندوز | ★ 9 |
 
 ## 🔥 Live Auto-Updated Trackers (56 Indexed SEO Pages)
 
