@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-04T06:55:58Z",
+  "updated_at": "2026-12-04T12:59:18Z",
   "totals": {
     "repos_count": 17,
     "pages_count": 56,
-    "pages_daily": 0,
-    "pages_weekly": 28,
-    "pages_monthly": 80,
-    "pages_all_time": 93,
+    "pages_daily": 1,
+    "pages_weekly": 29,
+    "pages_monthly": 81,
+    "pages_all_time": 94,
     "repos_daily": 0,
-    "repos_weekly": 165,
-    "repos_monthly": 584,
-    "repos_uniques_monthly": 345,
+    "repos_weekly": 214,
+    "repos_monthly": 633,
+    "repos_uniques_monthly": 373,
     "total_stars": 9
   },
   "dates_30": [
@@ -75,7 +75,7 @@
     1,
     12,
     4,
-    0
+    1
   ],
   "repo_series_30": [
     0,
@@ -106,7 +106,7 @@
     21,
     31,
     34,
-    0,
+    49,
     0
   ],
   "repositories": [
@@ -116,17 +116,17 @@
       "description": "Autonomous zero-config Android & Windows VPN client (VLESS REALITY, Cloudflare MASQUE HTTP/3, AmneziaWG, WireGuard, Outline, Hysteria 2, XHTTP, Wintun) with Gaming Mode 10s ping stability, live method badge & auto-failover. فیلترشکن هوشمند، گیمینگ و رایگان اندروید و ویندوز",
       "homepage": "https://oneforallhub.github.io/HotaruNet/",
       "daily_views": 0,
-      "weekly_views": 146,
-      "monthly_views": 508,
-      "weekly_uniques": 91,
-      "monthly_uniques": 286,
-      "clones_14d": 241,
+      "weekly_views": 191,
+      "monthly_views": 553,
+      "weekly_uniques": 116,
+      "monthly_uniques": 311,
+      "clones_14d": 222,
       "stars": 9,
       "forks": 1,
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 51
+          "count": 41
         },
         {
           "referrer": "lowendtalk.com",
@@ -134,7 +134,7 @@
         },
         {
           "referrer": "xdaforums.com",
-          "count": 7
+          "count": 8
         },
         {
           "referrer": "elevenforum.com",
@@ -152,17 +152,17 @@
       "description": "Live auto-updated directory of free LLM APIs & AI models with automated status checks, context windows, and JSON/CSV feeds.",
       "homepage": "https://oneforallhub.github.io/free-llm-apis-live/",
       "daily_views": 0,
-      "weekly_views": 8,
-      "monthly_views": 20,
-      "weekly_uniques": 8,
-      "monthly_uniques": 19,
-      "clones_14d": 647,
+      "weekly_views": 11,
+      "monthly_views": 23,
+      "weekly_uniques": 10,
+      "monthly_uniques": 21,
+      "clones_14d": 687,
       "stars": 0,
       "forks": 0,
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 8
+          "count": 9
         }
       ]
     },
@@ -176,7 +176,7 @@
       "monthly_views": 13,
       "weekly_uniques": 5,
       "monthly_uniques": 12,
-      "clones_14d": 713,
+      "clones_14d": 786,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -196,7 +196,7 @@
       "monthly_views": 10,
       "weekly_uniques": 0,
       "monthly_uniques": 8,
-      "clones_14d": 615,
+      "clones_14d": 660,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -236,7 +236,7 @@
       "monthly_views": 5,
       "weekly_uniques": 0,
       "monthly_uniques": 2,
-      "clones_14d": 10,
+      "clones_14d": 12,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -256,7 +256,7 @@
       "monthly_views": 5,
       "weekly_uniques": 2,
       "monthly_uniques": 5,
-      "clones_14d": 721,
+      "clones_14d": 767,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -271,10 +271,30 @@
       "monthly_views": 3,
       "weekly_uniques": 0,
       "monthly_uniques": 1,
-      "clones_14d": 7,
+      "clones_14d": 9,
       "stars": 0,
       "forks": 0,
       "referrers": []
+    },
+    {
+      "repo": "free-games-radar",
+      "url": "https://github.com/OneForAllHub/free-games-radar",
+      "description": "Free Games Radar - Automated tracker for temporarily free PC games on Epic Games, Steam, GOG & more with claim links, end dates, and Telegram alerts.",
+      "homepage": "https://oneforallhub.github.io/free-games-radar/",
+      "daily_views": 0,
+      "weekly_views": 1,
+      "monthly_views": 3,
+      "weekly_uniques": 1,
+      "monthly_uniques": 3,
+      "clones_14d": 659,
+      "stars": 0,
+      "forks": 0,
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 2
+        }
+      ]
     },
     {
       "repo": "awesome-tunneling",
@@ -306,7 +326,7 @@
       "monthly_views": 2,
       "weekly_uniques": 1,
       "monthly_uniques": 2,
-      "clones_14d": 634,
+      "clones_14d": 667,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -321,27 +341,7 @@
       "monthly_views": 2,
       "weekly_uniques": 1,
       "monthly_uniques": 2,
-      "clones_14d": 546,
-      "stars": 0,
-      "forks": 0,
-      "referrers": [
-        {
-          "referrer": "github.com",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "repo": "free-games-radar",
-      "url": "https://github.com/OneForAllHub/free-games-radar",
-      "description": "Free Games Radar - Automated tracker for temporarily free PC games on Epic Games, Steam, GOG & more with claim links, end dates, and Telegram alerts.",
-      "homepage": "https://oneforallhub.github.io/free-games-radar/",
-      "daily_views": 0,
-      "weekly_views": 0,
-      "monthly_views": 2,
-      "weekly_uniques": 0,
-      "monthly_uniques": 2,
-      "clones_14d": 601,
+      "clones_14d": 569,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -361,7 +361,7 @@
       "monthly_views": 1,
       "weekly_uniques": 0,
       "monthly_uniques": 1,
-      "clones_14d": 6,
+      "clones_14d": 7,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -381,7 +381,7 @@
       "monthly_views": 1,
       "weekly_uniques": 0,
       "monthly_uniques": 1,
-      "clones_14d": 5,
+      "clones_14d": 7,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -401,7 +401,7 @@
       "monthly_views": 1,
       "weekly_uniques": 1,
       "monthly_uniques": 1,
-      "clones_14d": 612,
+      "clones_14d": 675,
       "stars": 0,
       "forks": 0,
       "referrers": [
@@ -421,7 +421,7 @@
       "monthly_views": 1,
       "weekly_uniques": 0,
       "monthly_uniques": 1,
-      "clones_14d": 561,
+      "clones_14d": 609,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -436,7 +436,7 @@
       "monthly_views": 0,
       "weekly_uniques": 0,
       "monthly_uniques": 0,
-      "clones_14d": 7,
+      "clones_14d": 8,
       "stars": 0,
       "forks": 0,
       "referrers": []
@@ -447,65 +447,65 @@
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet",
       "title": "Overview",
-      "count": 167,
-      "uniques": 120,
+      "count": 155,
+      "uniques": 123,
       "url": "https://github.com/OneForAllHub/HotaruNet"
     },
     {
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/releases/tag/v2.3.44",
       "title": "/releases/tag/v2.3.44",
-      "count": 82,
-      "uniques": 64,
+      "count": 83,
+      "uniques": 65,
       "url": "https://github.com/OneForAllHub/HotaruNet/releases/tag/v2.3.44"
     },
     {
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/releases/tag/v2.3.45",
       "title": "/releases/tag/v2.3.45",
-      "count": 70,
-      "uniques": 54,
+      "count": 71,
+      "uniques": 55,
       "url": "https://github.com/OneForAllHub/HotaruNet/releases/tag/v2.3.45"
     },
     {
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/releases/tag/v2.3.43",
       "title": "/releases/tag/v2.3.43",
-      "count": 55,
-      "uniques": 41,
+      "count": 48,
+      "uniques": 35,
       "url": "https://github.com/OneForAllHub/HotaruNet/releases/tag/v2.3.43"
     },
     {
       "repo": "HotaruNet",
       "path": "/OneForAllHub/HotaruNet/releases",
       "title": "/releases",
-      "count": 26,
-      "uniques": 21,
+      "count": 23,
+      "uniques": 19,
       "url": "https://github.com/OneForAllHub/HotaruNet/releases"
     },
     {
       "repo": "free-llm-apis-live",
       "path": "/OneForAllHub/free-llm-apis-live",
       "title": "Overview",
-      "count": 19,
-      "uniques": 18,
+      "count": 22,
+      "uniques": 20,
       "url": "https://github.com/OneForAllHub/free-llm-apis-live"
     },
     {
       "repo": "HotaruNet",
-      "path": "/OneForAllHub/HotaruNet/releases/tag/v2.3.42",
-      "title": "/releases/tag/v2.3.42",
-      "count": 19,
-      "uniques": 16,
-      "url": "https://github.com/OneForAllHub/HotaruNet/releases/tag/v2.3.42"
+      "path": "/OneForAllHub/HotaruNet/releases/tag/v2.3.46",
+      "title": "/releases/tag/v2.3.46",
+      "count": 14,
+      "uniques": 11,
+      "url": "https://github.com/OneForAllHub/HotaruNet/releases/tag/v2.3.46"
     },
     {
       "repo": "HotaruNet",
-      "path": "/OneForAllHub/HotaruNet/blob/main/README.fa.md",
-      "title": "/blob/main/README.fa.md",
-      "count": 10,
-      "uniques": 5,
-      "url": "https://github.com/OneForAllHub/HotaruNet/blob/main/README.fa.md"
+      "path": "/C:/Users/marco/Documents/dsa.html",
+      "title": "ts/dsa.html",
+      "count": 12,
+      "uniques": 1,
+      "url": "https://github.com/C:/Users/marco/Documents/dsa.html"
     },
     {
       "repo": "daily-cve-security-feed",
@@ -525,19 +525,11 @@
     },
     {
       "repo": "HotaruNet",
-      "path": "/C:/Users/marco/Documents/dsa.html",
-      "title": "ts/dsa.html",
-      "count": 7,
-      "uniques": 1,
-      "url": "https://github.com/C:/Users/marco/Documents/dsa.html"
-    },
-    {
-      "repo": "HotaruNet",
-      "path": "/OneForAllHub/HotaruNet/tree/main/V2rayNG",
-      "title": "/tree/main/V2rayNG",
+      "path": "/OneForAllHub/HotaruNet/blob/main/README.fa.md",
+      "title": "/blob/main/README.fa.md",
       "count": 6,
       "uniques": 4,
-      "url": "https://github.com/OneForAllHub/HotaruNet/tree/main/V2rayNG"
+      "url": "https://github.com/OneForAllHub/HotaruNet/blob/main/README.fa.md"
     },
     {
       "repo": "trending-ai-mcp-radar",
@@ -554,6 +546,22 @@
       "count": 5,
       "uniques": 4,
       "url": "https://github.com/OneForAllHub/HotaruNet/tree/main/assets/screenshots"
+    },
+    {
+      "repo": "HotaruNet",
+      "path": "/OneForAllHub/HotaruNet/issues",
+      "title": "/issues",
+      "count": 4,
+      "uniques": 4,
+      "url": "https://github.com/OneForAllHub/HotaruNet/issues"
+    },
+    {
+      "repo": "free-games-radar",
+      "path": "/OneForAllHub/free-games-radar",
+      "title": "Overview",
+      "count": 3,
+      "uniques": 3,
+      "url": "https://github.com/OneForAllHub/free-games-radar"
     },
     {
       "repo": "winget-pkgs",
@@ -586,14 +594,6 @@
       "count": 2,
       "uniques": 2,
       "url": "https://github.com/OneForAllHub/free-for-devs-live"
-    },
-    {
-      "repo": "free-games-radar",
-      "path": "/OneForAllHub/free-games-radar",
-      "title": "Overview",
-      "count": 2,
-      "uniques": 2,
-      "url": "https://github.com/OneForAllHub/free-games-radar"
     },
     {
       "repo": "awesome-anticensor",
@@ -860,10 +860,10 @@
       "title": "LLM API Pricing Tracker — Daily Cost per 1M Tokens & Context Comparison",
       "url": "https://oneforallhub.github.io/llm-pricing-tracker/",
       "type": "Main Hub",
-      "daily": 0,
-      "weekly": 4,
-      "monthly": 10,
-      "total": 10
+      "daily": 1,
+      "weekly": 5,
+      "monthly": 11,
+      "total": 11
     },
     {
       "repo": "llm-pricing-tracker",
