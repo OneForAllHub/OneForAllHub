@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:54:02Z",
+  "updated_at": "2026-12-05T06:51:17Z",
   "totals": {
     "repos_count": 17,
     "pages_count": 56,
@@ -11,7 +11,7 @@
     "repos_weekly": 160,
     "repos_monthly": 633,
     "repos_uniques_monthly": 373,
-    "total_stars": 12
+    "total_stars": 13
   },
   "dates_30": [
     "2026-11-06",
@@ -113,7 +113,7 @@
     {
       "repo": "HotaruNet",
       "url": "https://github.com/OneForAllHub/HotaruNet",
-      "description": "Autonomous zero-config Android & Windows VPN client (VLESS REALITY, Cloudflare MASQUE HTTP/3, AmneziaWG, WireGuard, Outline, Hysteria 2, XHTTP, Wintun) with Gaming Mode 10s ping stability, live method badge & auto-failover. فیلترشکن هوشمند، گیمینگ و رایگان اندروید و ویندوز",
+      "description": "Free, open-source zero-config VPN for Android & Windows - RTT-first node selection, 180+ healthy nodes in 24 countries, VLESS REALITY, Hysteria 2, Shadowsocks, VMess and Trojan.",
       "homepage": "https://oneforallhub.github.io/HotaruNet/",
       "daily_views": 0,
       "weekly_views": 139,
@@ -121,7 +121,7 @@
       "weekly_uniques": 85,
       "monthly_uniques": 311,
       "clones_14d": 222,
-      "stars": 12,
+      "stars": 13,
       "forks": 1,
       "referrers": [
         {

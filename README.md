@@ -10,7 +10,7 @@ Auto-updated open-source datasets, live developer directories, security intellig
 
 | Project | Description | Stars |
 | --- | --- | ---: |
-| [HotaruNet](https://github.com/OneForAllHub/HotaruNet) | Autonomous zero-config Android & Windows VPN client (VLESS REALITY, Cloudflare MASQUE HTTP/3, AmneziaWG, WireGuard, Outline, Hysteria 2, XHTTP, Wintun) with Gaming Mode 10s ping stability, live method badge & auto-failover. فیلترشکن هوشمند، گیمینگ و رایگان اندروید و ویندوز | ★ 12 |
+| [HotaruNet](https://github.com/OneForAllHub/HotaruNet) | Free, open-source zero-config VPN for Android & Windows - RTT-first node selection, 180+ healthy nodes in 24 countries, VLESS REALITY, Hysteria 2, Shadowsocks, VMess and Trojan. | ★ 13 |
 
 ## 🔥 Live Auto-Updated Trackers (56 Indexed SEO Pages)
 
