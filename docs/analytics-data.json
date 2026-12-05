@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-12-04T18:50:22Z",
+  "updated_at": "2026-12-05T00:54:02Z",
   "totals": {
     "repos_count": 17,
     "pages_count": 56,
-    "pages_daily": 1,
-    "pages_weekly": 29,
+    "pages_daily": 0,
+    "pages_weekly": 19,
     "pages_monthly": 81,
     "pages_all_time": 94,
     "repos_daily": 0,
-    "repos_weekly": 214,
+    "repos_weekly": 160,
     "repos_monthly": 633,
     "repos_uniques_monthly": 373,
     "total_stars": 12
   },
   "dates_30": [
-    "2026-11-05",
     "2026-11-06",
     "2026-11-07",
     "2026-11-08",
@@ -43,10 +42,10 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "page_series_30": [
-    0,
     0,
     0,
     0,
@@ -75,10 +74,10 @@
     1,
     12,
     4,
-    1
+    1,
+    0
   ],
   "repo_series_30": [
-    0,
     0,
     0,
     0,
@@ -107,6 +106,7 @@
     31,
     34,
     49,
+    0,
     0
   ],
   "repositories": [
@@ -116,9 +116,9 @@
       "description": "Autonomous zero-config Android & Windows VPN client (VLESS REALITY, Cloudflare MASQUE HTTP/3, AmneziaWG, WireGuard, Outline, Hysteria 2, XHTTP, Wintun) with Gaming Mode 10s ping stability, live method badge & auto-failover. فیلترشکن هوشمند، گیمینگ و رایگان اندروید و ویندوز",
       "homepage": "https://oneforallhub.github.io/HotaruNet/",
       "daily_views": 0,
-      "weekly_views": 191,
+      "weekly_views": 139,
       "monthly_views": 553,
-      "weekly_uniques": 116,
+      "weekly_uniques": 85,
       "monthly_uniques": 311,
       "clones_14d": 222,
       "stars": 12,
@@ -152,9 +152,9 @@
       "description": "Live auto-updated directory of free LLM APIs & AI models with automated status checks, context windows, and JSON/CSV feeds.",
       "homepage": "https://oneforallhub.github.io/free-llm-apis-live/",
       "daily_views": 0,
-      "weekly_views": 11,
+      "weekly_views": 9,
       "monthly_views": 23,
-      "weekly_uniques": 10,
+      "weekly_uniques": 8,
       "monthly_uniques": 21,
       "clones_14d": 687,
       "stars": 0,
@@ -765,7 +765,7 @@
       "url": "https://oneforallhub.github.io/free-llm-apis-live/",
       "type": "Main Hub",
       "daily": 0,
-      "weekly": 11,
+      "weekly": 6,
       "monthly": 22,
       "total": 22
     },
@@ -777,7 +777,7 @@
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/free-llm-providers.html",
       "type": "SEO Page",
       "daily": 0,
-      "weekly": 4,
+      "weekly": 1,
       "monthly": 7,
       "total": 7
     },
@@ -789,7 +789,7 @@
       "url": "https://oneforallhub.github.io/free-llm-apis-live/pages/baidu-free-models.html",
       "type": "SEO Page",
       "daily": 0,
-      "weekly": 4,
+      "weekly": 3,
       "monthly": 6,
       "total": 6
     },
@@ -860,8 +860,8 @@
       "title": "LLM API Pricing Tracker — Daily Cost per 1M Tokens & Context Comparison",
       "url": "https://oneforallhub.github.io/llm-pricing-tracker/",
       "type": "Main Hub",
-      "daily": 1,
-      "weekly": 5,
+      "daily": 0,
+      "weekly": 4,
       "monthly": 11,
       "total": 11
     },
